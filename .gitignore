@@ -1,0 +1,23 @@
+# Arduino IDE
+*.hex
+*.elf
+*.bin
+*.map
+*.eep
+*.o
+*.d
+build/
+out/
+.cache/
+arduino_build_*/
+arduino_cache_*/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local logs and temporary files
+*.log
+*.tmp
